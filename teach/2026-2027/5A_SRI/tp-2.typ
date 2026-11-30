@@ -24,3 +24,13 @@
 #laas-slide(title: "Architecture", alignment: horizon + center)[
   #image("../../../media/architecture.svg")
 ]
+
+#laas-slide(title: "Objectif")[
+  dans des terminaux séparés:
+  - `uv run ./manager.py`
+  - `uv run ./minion.py`
+  - `uv run ./minion.py`
+  - `uv run ./boss.py`
+
+  Le boss doit créer 10 taches, les minions doivent se les partager, le boss doit vérifier les réultats
+]

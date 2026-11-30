@@ -12,7 +12,15 @@ class manager.py|QueueManager {
  result_queue
 }
 
-multiprocessing|BaseManager <|-- manager.py|QueueManager
+class task.py|Task {
+ identifier
+ size
+ a
+ b
+ x
+ time
+ work()
+}
 
 class manager.py|QueueClient {
  get_task_queue()
@@ -29,33 +37,9 @@ class minion.py|Minion {
         task
 }
 
+multiprocessing|BaseManager <|-right- manager.py|QueueManager
+
 manager.py|QueueClient <|-- boss.py|Boss
 manager.py|QueueClient <|-- minion.py|Minion
-
-
-boss.py|Boss::tasks    -* task.py|Task
-minion.py|Minion::task -o task.py|Task
-
-
-class task.py|Task {
- identifier
- size
- a
- b
- x
- time
- work()
-}
-
-class unittest|TestCase {
-}
-
-class test_task.py|TestTask {
-test_task()
-}
-
-unittest|TestCase <|-- test_task.py|TestTask
-
-test_task.py|TestTask::test_task    -o task.py|Task
 
 @enduml
