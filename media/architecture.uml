@@ -1,28 +1,43 @@
 @startuml
 
-class multiprocessing.BaseManager {
+set separator |
+
+class multiprocessing|BaseManager {
 }
 
-class QueueManager {
+class manager.py|QueueManager {
+ get_task_queue()
+ get_result_queue()
  task_queue
  result_queue
 }
 
-multiprocessing.BaseManager <|-- QueueManager
+multiprocessing|BaseManager <|-- manager.py|QueueManager
 
-class QueueClient {
+class manager.py|QueueClient {
+ get_task_queue()
+ get_result_queue()
+ task_queue
+ result_queue
 }
 
-class Boss {
+class boss.py|Boss {
+        tasks
 }
 
-class Minion {
+class minion.py|Minion {
+        task
 }
 
-QueueClient <|-- Boss
-QueueClient <|-- Minion
+manager.py|QueueClient <|-- boss.py|Boss
+manager.py|QueueClient <|-- minion.py|Minion
 
-class Task {
+
+boss.py|Boss::tasks    -* task.py|Task
+minion.py|Minion::task -o task.py|Task
+
+
+class task.py|Task {
  identifier
  size
  a
@@ -31,5 +46,16 @@ class Task {
  time
  work()
 }
+
+class unittest|TestCase {
+}
+
+class test_task.py|TestTask {
+test_task()
+}
+
+unittest|TestCase <|-- test_task.py|TestTask
+
+test_task.py|TestTask::test_task    -o task.py|Task
 
 @enduml

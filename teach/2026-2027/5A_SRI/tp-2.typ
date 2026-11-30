@@ -9,10 +9,18 @@
   date: "2026-11-30",
 )
 
+#laas-slide(title: "Nouveau clone")[
+  On vérifie que ce qu’il y a sur github marche encore:
+
+  - `git clone git@github.com:…`
+  - `cd …`
+  - `uv run python -m unittest`
+]
+
 #laas-slide(title: "Python: Multiprocessing", alignment: horizon + center)[
   #link("https://docs.python.org/3/library/multiprocessing.html")
 ]
 
 #laas-slide(title: "Architecture", alignment: horizon + center)[
-  #image("../../../media/architecture.png")
+  #image("../../../media/architecture.svg")
 ]
