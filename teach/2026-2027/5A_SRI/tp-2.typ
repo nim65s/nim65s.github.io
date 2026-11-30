@@ -6,7 +6,7 @@
   doc,
   presentation_title: "TP 2",
   presentation_subtitle: "UPSSITECH - KUSR9AC3",
-  date: "2025-11-30",
+  date: "2026-11-30",
 )
 
 #laas-slide(title: "Python: Multiprocessing", alignment: horizon + center)[
