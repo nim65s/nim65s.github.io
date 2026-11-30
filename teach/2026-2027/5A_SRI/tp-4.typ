@@ -11,6 +11,8 @@
 
 #laas-slide(title: "Proxy HTTP")[
   #link("https://github.com/nim65s/nim65s.github.io/blob/main/src/proxy.py")
+
+  valider avec `curl http://localhost:8000` (ou un navigateur web)
 ]
 
 #laas-slide(title: "Client C++")[
