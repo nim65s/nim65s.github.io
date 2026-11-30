@@ -10,15 +10,15 @@ include(FetchContent)
 FetchContent_Declare(
   json
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
-  URL "https://github.com/nlohmann/json/releases/download/v3.11.3/json.tar.xz")
+  URL "https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz")
 FetchContent_Declare(
   cpr
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
-  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.10.5.tar.gz")
+  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.15.1.tar.gz")
 FetchContent_Declare(
   eigen
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
-  URL "https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.gz")
+  URL "https://gitlab.com/libeigen/eigen/-/archive/5.0.1/eigen-5.0.1.tar.gz")
 FetchContent_MakeAvailable(json eigen cpr)
 find_package(OpenMP REQUIRED COMPONENTS CXX)
 

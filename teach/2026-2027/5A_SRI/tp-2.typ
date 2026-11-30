@@ -27,10 +27,10 @@
 
 #laas-slide(title: "Objectif")[
   dans des terminaux séparés:
-  - `uv run ./manager.py`
-  - `uv run ./minion.py`
-  - `uv run ./minion.py`
-  - `uv run ./boss.py`
+  - `uv run ./src/tp_multithreading/manager.py`
+  - `uv run ./src/tp_multithreading/minion.py`
+  - `uv run ./src/tp_multithreading/minion.py`
+  - `uv run ./src/tp_multithreading/boss.py`
 
   Le boss doit créer 10 taches, les minions doivent se les partager, le boss doit vérifier les réultats
 ]
