@@ -14,7 +14,7 @@
 
   - `git clone git@github.com:…`
   - `cd …`
-  - `uv run python -m unittest`
+  - `uv run python -m unittest discover -s src`
 ]
 
 #laas-slide(title: "Python: Multiprocessing", alignment: horizon + center)[

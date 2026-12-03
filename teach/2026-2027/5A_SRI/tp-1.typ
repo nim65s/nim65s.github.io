@@ -121,7 +121,7 @@
   $ uv add numpy
   $ curl https://gitlab.laas.fr/gsaurel/homepage\
          /-/raw/main/src/task.py \
-         -o task.py
+         -o src/tp_multithreading/task.py
   ```
 
   Ce fichier contient une classe `Task` qui permet de résoudre $A x = B$ en mesurant le temps nécessaire à cette résolution.
@@ -165,7 +165,7 @@
   Ajoutez un fichier `.github/workflows/ci.yml`, qui vérifie:
 
   - les outils: `uv run pre-commit run -a`
-  - les tests: `uv run python -m unittest`
+  - les tests: `uv run python -m unittest discover -s src`
 
   et qui s’execute `on: [push]`
 
