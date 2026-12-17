@@ -5,6 +5,7 @@ set(PROJECT_NAME "low_level")
 project(${PROJECT_NAME})
 
 option(CPR_ENABLE_SSL "" OFF)
+option(CPR_CURL_USE_LIBPSL "" OFF)
 
 include(FetchContent)
 FetchContent_Declare(
@@ -14,9 +15,7 @@ FetchContent_Declare(
 FetchContent_Declare(
   cpr
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
-  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.15.1.tar.gz"
-  CMAKE_ARGS -DCPR_CURL_USE_LIBPSL=OFF
-  )
+  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.15.1.tar.gz")
 FetchContent_Declare(
   eigen
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
