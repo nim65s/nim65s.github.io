@@ -14,7 +14,9 @@ FetchContent_Declare(
 FetchContent_Declare(
   cpr
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
-  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.15.1.tar.gz")
+  URL "https://github.com/libcpr/cpr/archive/refs/tags/1.15.1.tar.gz"
+  CMAKE_ARGS -DCPR_CURL_USE_LIBPSL=OFF
+  )
 FetchContent_Declare(
   eigen
   DOWNLOAD_EXTRACT_TIMESTAMP OFF
